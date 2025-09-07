@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* ヘッダー */
+header {
+  background: #2563eb;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+header nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: goldenrod; /* 例：ロゴだけ黄色にする */
+}
+
+/* ヒーローエリア */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: url("https://placehold.co/1200x400") no-repeat center/cover;
+  color: white;
+}
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.hero .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+/* サービスセクション */
+.services {
+  display: flex;
+  justify-content: space-around;
+  margin: 40px 20px;
+}
+.card { background: white; 
+  padding: 20px;
+  border-radius: 10px; 
+  width: 30%; 
+  box-shadow: 0 4px 3px rgba(0,0,0,0.1);
+
+; 
+}
+
+
+/* お問い合わせ */
+.contact {
+  background: #fff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* フッター */
+footer {
+  background: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+@media (max-width: 768px) {
+  .services {
+    display: block;   /* 縦並びに変更 */
+  }
+  .card {
+    width: 100%;      /* 横幅いっぱい */
+    margin-bottom: 20px;
+  }
+}
